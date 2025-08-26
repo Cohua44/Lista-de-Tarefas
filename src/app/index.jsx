@@ -23,12 +23,13 @@ export default function Index(){
             <Input
             placeholder={"Digite aqui a tarefa"}
             onTextChange={setTextTyped}
-            value={textTyped}
-            />
+            value={textTyped}/>
+
             <Botão
-            click={pegarTexto}
-            >Apertar
+            click={pegarTexto}>
+                Adicionar
             </Botão>
+
             {tasks.map(tarefa => (
         <ListItem key={tarefa.id} tarefa={tarefa} />
   ))}
