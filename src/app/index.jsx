@@ -24,7 +24,7 @@ export default function Index(){
             placeholder={"Digite aqui a tarefa"}
             onTextChange={setTextTyped}
             value={textTyped}/>
-
+            
             <Botão
             click={pegarTexto}>
                 Adicionar
